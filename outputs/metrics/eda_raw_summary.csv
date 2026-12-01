@@ -1,10 +1,10 @@
-dataset,rows,cols,duplicates,text_col,text_duplicates,label_col,label_dist,avg_words,median_words,religion_hits,religion_pct
-1. IDNHoaxCorpus,4617,6,6,tweet,59,label,"hoax: 3042, ?: 845, valid: 730",19.04,16.0,255,5.52
-2. Ireddragonicy Indonesian Hoax News,16674,13,0,body_text,35,category,Klarifikasi Hoaks: 16674,111.93,108.0,1912,11.47
-3. Rifky Indonesian Hoax News (HuggingFace),17806,3,30,title,104,,Tidak tersedia,11.18,11.0,1387,7.79
-4a. Mendeley 250 News,250,2,0,berita,0,tagging,"Valid: 159, Hoax: 91",329.46,289.0,105,42.0
-4b. Mendeley 600 News,600,2,0,berita,0,tagging,"Valid: 372, Hoax: 228",309.54,268.0,222,37.0
-5a. AbdulAzis - AntaraNews,4066,5,0,narasi,0,label,0: 4066,107.89,110.0,310,7.62
-5b. AbdulAzis - Detik,3576,5,0,narasi,0,label,0: 3576,95.87,111.0,259,7.24
-5c. AbdulAzis - Kompas,4499,5,0,narasi,0,label,0: 4499,112.3,113.0,207,4.6
-5d. AbdulAzis - TurnBackHoax,11816,5,0,narasi,0,hoax,1: 11816,60.69,47.0,863,7.3
+dataset,rows,cols,duplicates,text_col,text_duplicates,label_col,label_dist,avg_words,median_words,p95_words,avg_chars,religion_hits,religion_pct
+1. IDNHoaxCorpus,4617,6,6,tweet,59,label,"hoax: 3042, ?: 845, valid: 730",19.04,16.0,40.0,142.5,296,6.41
+2. Ireddragonicy Indonesian Hoax News,16674,13,0,body_text,35,category,Klarifikasi Hoaks: 16674,111.93,108.0,170.0,998.3,2369,14.21
+3. Rifky Indonesian Hoax News (HuggingFace),17806,3,30,title,104,,Tidak tersedia,11.18,11.0,18.0,79.9,1814,10.19
+4a. Mendeley 250 News,250,2,0,berita,0,tagging,"Valid: 159, Hoax: 91",329.46,289.0,686.7,2340.9,108,43.2
+4b. Mendeley 600 News,600,2,0,berita,0,tagging,"Valid: 372, Hoax: 228",309.54,268.0,588.0,2213.1,230,38.33
+5a. AbdulAzis - AntaraNews,4066,5,0,narasi,0,label,0: 4066,107.89,110.0,126.0,794.5,475,11.68
+5b. AbdulAzis - Detik,3576,5,0,narasi,0,label,0: 3576,95.87,111.0,128.0,687.8,547,15.3
+5c. AbdulAzis - Kompas,4499,5,0,narasi,0,label,0: 4499,112.3,113.0,127.0,816.1,565,12.56
+5d. AbdulAzis - TurnBackHoax,11816,5,0,narasi,0,hoax,1: 11816,60.69,47.0,150.0,425.5,1151,9.74
