@@ -1,0 +1,5 @@
+split,total_rows,fakta_count,hoaks_count,hoaks_pct,mean_words
+Total,1846,858,988,53.52,88.74
+Train (70%),1292,601,691,53.48,89.58
+Validation (15%),277,128,149,53.79,88.87
+Test (15%),277,129,148,53.43,84.67
