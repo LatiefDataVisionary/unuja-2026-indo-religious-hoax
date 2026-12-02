@@ -1,0 +1,2 @@
+model_a,model_b,a_wrong_b_right,a_right_b_wrong,p_value
+IndoBERT (256),TF-IDF + Logistic Regression,1,1,1.0

@@ -1,0 +1,5 @@
+partisi,median_tokens,p95_tokens,max_tokens,pct_truncated_256,pct_truncated_512
+Train,133.0,203.5,850,2.4,0.08
+Validation,133.0,195.2,430,1.08,0.0
+Test,130.0,194.4,306,1.44,0.0
+OOD Mendeley,388.0,932.1,1716,78.44,28.44

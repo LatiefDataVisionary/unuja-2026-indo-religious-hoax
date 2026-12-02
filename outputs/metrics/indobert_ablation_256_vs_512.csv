@@ -1,0 +1,5 @@
+skenario,model,accuracy,precision_macro,recall_macro,f1_macro,f1_hoaks,roc_auc,latency_ms_per_doc
+In-Domain (277),IndoBERT (max_len=256),99.28,99.33,99.22,99.27,99.33,99.94,14.8481
+In-Domain (277),IndoBERT (max_len=512),99.64,99.66,99.61,99.64,99.66,100.0,30.2918
+OOD Mendeley (218),IndoBERT (max_len=256),59.17,56.78,56.56,56.61,46.06,61.91,15.6591
+OOD Mendeley (218),IndoBERT (max_len=512),55.96,56.46,56.75,55.66,52.0,61.46,31.5518
