@@ -1,0 +1,5 @@
+model,accuracy,precision_macro,recall_macro,f1_macro,f1_hoaks,roc_auc,latency_ms_per_doc
+TF-IDF + Logistic Regression,99.28,99.27,99.27,99.27,99.32,99.97,0.4101
+IndoBERT (Fine-Tuned),99.28,99.33,99.22,99.27,99.33,99.94,14.8024
+TF-IDF + Linear SVM,98.19,98.14,98.26,98.19,98.29,99.94,0.1105
+TF-IDF + Naive Bayes,97.47,97.41,97.59,97.47,97.59,99.9,0.1143
